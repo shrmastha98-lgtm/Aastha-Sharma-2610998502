@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 1 - Client Server Architecture</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            color: #17365d;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        p, li {
+            line-height: 1.7;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #dce6f1;
+        }
+
+        pre {
+            background: #eef2f7;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        .back {
+            display: inline-block;
+            padding: 10px 16px;
+            background: #17365d;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Experiment 1</h1>
+    <h2>Client-Server Architecture and Observation
+    of HTTP Requests and Responses using Browser Developer Tools</h2>
+
+    <div class="box">
+        <h2>Aim</h2>
+        <p>
+            To understand Client-Server Architecture and
+            observe HTTP requests and responses using
+            Browser Developer Tools.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Introduction</h2>
+        <p>
+            Client-Server Architecture is a network model
+            in which a client requests services or resources
+            from a server. The server processes the request
+            and sends a response back to the client.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Theory</h2>
+
+        <h3>1. Client</h3>
+        <p>
+            A client is a device or application that sends
+            requests to a server. A web browser is an example
+            of a client.
+        </p>
+
+        <h3>2. Server</h3>
+        <p>
+            A server is a computer or software that receives
+            client requests, processes them and provides
+            the required resources.
+        </p>
+
+        <h3>3. HTTP Protocol</h3>
+        <p>
+            HTTP stands for Hypertext Transfer Protocol.
+            It is used for communication between web
+            browsers and web servers.
+        </p>
+
+        <h3>4. HTTP Request</h3>
+        <p>
+            An HTTP request is a message sent by the client
+            to the server to access a resource or perform
+            an operation.
+        </p>
+
+        <h3>5. HTTP Response</h3>
+        <p>
+            An HTTP response is the message returned by
+            the server. It contains a status code, headers
+            and sometimes a response body.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Working of Client-Server Architecture</h2>
+
+        <ol>
+            <li>The user enters a website URL in the browser.</li>
+            <li>The browser sends an HTTP request to the server.</li>
+            <li>The server receives and processes the request.</li>
+            <li>The server sends an HTTP response.</li>
+            <li>The browser displays the requested webpage.</li>
+        </ol>
+
+        <pre>
+Client (Browser)
+       |
+       | HTTP Request
+       v
+   Web Server
+       |
+       | HTTP Response
+       v
+Client (Browser)
+        </pre>
+    </div>
+
+    <div class="box">
+        <h2>Procedure</h2>
+
+        <ol>
+            <li>Open a web browser such as Google Chrome or Microsoft Edge.</li>
+            <li>Visit any website.</li>
+            <li>Right-click on the webpage and select Inspect.</li>
+            <li>Open the Network tab in Developer Tools.</li>
+            <li>Refresh the webpage.</li>
+            <li>Observe the list of HTTP requests.</li>
+            <li>Click on any request to view its details.</li>
+            <li>Observe the Headers, Payload and Response sections where available.</li>
+            <li>Note the HTTP method and status code.</li>
+        </ol>
+    </div>
+
+    <div class="box">
+        <h2>Observation</h2>
+
+        <table>
+            <tr>
+                <th>Component</th>
+                <th>Observation</th>
+            </tr>
+            <tr>
+                <td>Request Method</td>
+                <td>GET</td>
+            </tr>
+            <tr>
+                <td>Protocol</td>
+                <td>HTTP / HTTPS</td>
+            </tr>
+            <tr>
+                <td>Status Code</td>
+                <td>200 OK (for a successful request)</td>
+            </tr>
+            <tr>
+                <td>Request Headers</td>
+                <td>Contain information about the request.</td>
+            </tr>
+            <tr>
+                <td>Response</td>
+                <td>Contains data returned by the server.</td>
+            </tr>
+        </table>
+        <p>
+            Note: Actual observations may differ depending
+            on the website and the request selected.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Result</h2>
+        <p>
+            Client-Server Architecture was studied
+            successfully. HTTP requests and responses
+            were observed using Browser Developer Tools.
+        </p>
+    </div>
+
+    <a href="index.html" class="back">Back to Home</a>
+
+    <footer>
+        <p>Internet and Web Technology Lab</p>
+    </footer>
+
+</div>
+
+</body>
+</html>

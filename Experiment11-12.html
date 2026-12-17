@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Styled Blog</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style11-12.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: darkgreen;
+            text-align: center;
+        }
+
+        .highlight {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        /* Specificity demonstration */
+        #special {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Technology Blog</h1>
+
+        <h2>Introduction to CSS</h2>
+
+        <div class="blog-post">
+
+            <h2>What is CSS?</h2>
+
+            <p>
+                CSS stands for Cascading Style Sheets.
+                It is used to style and design HTML webpages.
+            </p>
+
+            <p class="highlight">
+                CSS controls colours, fonts, spacing and layout.
+            </p>
+
+            <!-- Inline CSS -->
+            <p style="color: blue; font-weight: bold;">
+                This paragraph uses inline CSS.
+            </p>
+
+            <!-- ID selector and inline CSS specificity -->
+            <p id="special"
+               style="color: purple;">
+                This paragraph demonstrates CSS specificity.
+            </p>
+
+        </div>
+
+        <h2>Types of CSS</h2>
+
+        <ol>
+            <li>Inline CSS</li>
+            <li>Internal CSS</li>
+            <li>External CSS</li>
+        </ol>
+
+    </div>
+
+    <footer id="footer">
+        <p>My Technology Blog | Created using HTML and CSS</p>
+    </footer>
+
+</body>
+</html>

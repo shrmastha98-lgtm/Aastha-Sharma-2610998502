@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Hover Effects and Animation</title>
+
+    <style>
+        /* Basic Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        /* Hover Effect */
+        .hover-button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hover-button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        /* Active Pseudo-class */
+        .hover-button:active {
+            background-color: red;
+            transform: scale(0.95);
+        }
+
+        /* Link Hover Effect */
+        a {
+            color: blue;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: green;
+        }
+
+        /* Pseudo-elements */
+        .heading::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        .heading::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* CSS Animation */
+        .animated-box {
+            width: 200px;
+            height: 120px;
+            background-color: lightblue;
+            margin: 30px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            animation: fadeIn 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0.3;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* Image Hover Animation */
+        img {
+            width: 200px;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.2);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>CSS Hover Effects and Animation</h1>
+
+        <h2 class="heading">Hover Effects</h2>
+
+        <p>Move your mouse over the button:</p>
+
+        <button class="hover-button">
+            Hover Over Me
+        </button>
+
+        <h2 class="heading">Link Hover Effect</h2>
+
+        <a href="https://www.google.com" target="_blank">
+            Visit Google
+        </a>
+
+        <h2 class="heading">CSS Animation</h2>
+
+        <div class="animated-box">
+            Animated Box
+        </div>
+
+        <h2 class="heading">Image Hover Effect</h2>
+
+        <img src="https://picsum.photos/300/200"
+             alt="Sample Image">
+
+    </div>
+
+</body>
+</html>
