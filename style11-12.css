@@ -1,0 +1,51 @@
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+/* Class Selector */
+.container {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.blog-post {
+    background-color: lightyellow;
+    padding: 15px;
+    margin: 15px 0;
+    border: 2px solid orange;
+}
+
+.text-style {
+    color: darkgreen;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ID Selector */
+#footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Specificity Demonstration */
+#special {
+    color: red;
+}
